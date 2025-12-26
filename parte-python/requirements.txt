@@ -1,0 +1,15 @@
+# Sistema Distribuido IA - Dependencias Python
+
+# Visión por computadora
+opencv-python==4.8.1.78
+numpy
+
+# Deep Learning (opcional, para entrenamiento)
+# torch==2.0.1
+# torchvision==0.15.2
+
+# Procesamiento de imágenes
+Pillow==10.0.0
+
+# Utilidades
+python-dateutil==2.8.2
